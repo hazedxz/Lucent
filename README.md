@@ -1,4 +1,4 @@
-# Lucent 💧
+# Lucent 
 Just a small tool to add that clean liquid glass / acrylic effect to the Windows File Explorer. I made this because the default Windows folders look a bit boring and I wanted something that felt more "minimalist" and premium.
 
 What it does:
